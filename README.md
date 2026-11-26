@@ -1,6 +1,6 @@
 # Cybersecurity learning
 
-# Cybersecurity Learning Journey
+# Cybersecurity Learning 
 
 Welcome to my cybersecurity portfolio.
 
